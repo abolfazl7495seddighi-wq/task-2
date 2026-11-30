@@ -30,7 +30,6 @@ input {
   font-family: inherit;
 }
 
-/* ---------- پنل اصلی ---------- */
 .panel {
   width: 816px;
   max-width: 100%;
@@ -69,7 +68,6 @@ input {
   font-size: 14px;
 }
 
-/* ---------- جدول (دسکتاپ) ---------- */
 .table {
   width: 100%;
   border-collapse: collapse;
@@ -98,7 +96,6 @@ input {
   color: var(--muted);
 }
 
-/* ---------- کارت (موبایل) ---------- */
 .cards {
   display: none;
   list-style: none;
@@ -121,7 +118,6 @@ input {
   align-items: center;
 }
 
-/* ---------- حالت خالی ---------- */
 .empty {
   flex: 1;
   display: flex;
@@ -133,7 +129,6 @@ input {
   font-size: 13px;
 }
 
-/* ---------- مودال ---------- */
 .overlay {
   position: fixed;
   inset: 0;
@@ -174,7 +169,6 @@ input {
   font-size: 14px;
 }
 
-/* ---------- فرم ---------- */
 .form {
   display: flex;
   flex-direction: column;
@@ -236,7 +230,6 @@ input {
   color: #fff;
 }
 
-/* ---------- موبایل ---------- */
 @media (max-width: 600px) {
   .panel {
     margin-top: 0;

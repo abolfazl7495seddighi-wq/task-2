@@ -43,7 +43,7 @@ function TransactionTable({ transactions, onDelete }) {
 
   return (
     <>
-      {/* دسکتاپ: جدول */}
+      
       <table className="table">
         <thead>
           <tr>
@@ -69,7 +69,6 @@ function TransactionTable({ transactions, onDelete }) {
         </tbody>
       </table>
 
-      {/* موبایل: لیست کارت */}
       <ul className="cards">
         {transactions.map((t) => (
           <li className="card" key={t.id}>

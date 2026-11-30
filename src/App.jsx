@@ -4,7 +4,6 @@ import AddTransactionForm from "./components/AddTransactionForm";
 import Modal from "./components/Modal";
 import "./App.css";
 
-// داده‌های اولیه (قبلاً ثابت بود، حالا وارد state می‌شود)
 const initialTransactions = [
   {
     id: 1,
@@ -21,9 +20,9 @@ const initialTransactions = [
 ];
 
 function App() {
-  // Lifting State Up: لیست تراکنش‌ها در والد نگه داشته می‌شود
+ 
   const [transactions, setTransactions] = useState(initialTransactions);
-  // نمایش یا عدم نمایش مودال
+  
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const handleAddTransaction = (newTransaction) => {
@@ -57,7 +56,6 @@ function App() {
 
       <TransactionTable transactions={transactions} onDelete={handleDeleteTransaction} />
 
-      {/* رندر شرطی */}
       {isModalOpen && (
         <Modal title="افزودن تراکنش" onClose={() => setIsModalOpen(false)}>
           <AddTransactionForm

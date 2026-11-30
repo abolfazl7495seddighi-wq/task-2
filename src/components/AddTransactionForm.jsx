@@ -1,6 +1,5 @@
 import { useState } from "react";
 
-// تبدیل تاریخ میلادی input به شمسی برای نمایش
 const toJalali = (isoDate) =>
   new Date(`${isoDate}T12:00:00`).toLocaleDateString("fa-IR", {
     year: "numeric",
@@ -16,14 +15,13 @@ function AddTransactionForm({ onSubmit, onCancel }) {
     description: "",
   });
 
-  // یک handler برای همه فیلدها (بر اساس name)
   const handleChange = (e) => {
     const { name, value } = e.target;
     setForm((prev) => ({ ...prev, [name]: value }));
   };
 
   const handleSubmit = (e) => {
-    e.preventDefault(); // جلوگیری از رفرش صفحه
+    e.preventDefault(); 
 
     if (!form.date || !form.amount || Number(form.amount) <= 0 || !form.description.trim()) {
       return;

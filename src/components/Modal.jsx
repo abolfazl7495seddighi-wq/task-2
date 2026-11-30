@@ -1,7 +1,6 @@
 function Modal({ title, onClose, children }) {
   return (
     <div className="overlay" onClick={onClose}>
-      {/* stopPropagation: کلیک داخل مودال، آن را نبندد */}
       <div className="modal" onClick={(e) => e.stopPropagation()}>
         <div className="modal-handle" />
         <div className="modal-header">
